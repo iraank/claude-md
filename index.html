@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLAUDE.md — Операційна інструкція робочого простору · Ira Ank</title>
+<meta name="description" content="Безкоштовний скіл: один файл правил, який Claude читає на початку кожної сесії. Для рекрутерів, коучів і власників малого бізнесу.">
+<meta property="og:title" content="CLAUDE.md — Операційна інструкція робочого простору">
+<meta property="og:description" content="Безкоштовний скіл від Іри Анк: Claude більше не забуває ваші правила.">
+<meta property="og:image" content="https://iraank.github.io/claude-md/og.png">
+<meta property="og:url" content="https://iraank.github.io/claude-md/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F0E5;--bg2:#EFE8D8;--ink:#1A1817;--muted:#5E5A55;--accent:#B03A2E;--rule:#C9C4BA;--card:#FFFCF6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;font-size:18px;line-height:1.65}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.serif{font-family:'Playfair Display',serif}
+em{font-family:'Playfair Display',serif;font-style:italic;color:var(--accent)}
+header{background:var(--bg2);padding:28px 0 64px}
+.top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+code{word-break:break-all}
+.eb{font-size:13px;letter-spacing:.3em;font-weight:500;color:var(--accent);text-transform:uppercase}
+.lang{display:flex;gap:6px}
+.lang button{font:600 13px 'IBM Plex Sans';letter-spacing:.12em;border:1.5px solid var(--ink);background:none;color:var(--ink);border-radius:40px;padding:6px 14px;cursor:pointer}
+.lang button.on{background:var(--ink);color:var(--bg)}
+.rule-a{height:2px;background:var(--accent);opacity:.85;margin:18px 0 48px}
+h1{font-family:'Playfair Display',serif;font-weight:600;font-size:clamp(40px,7vw,64px);line-height:1.06;letter-spacing:-.01em}
+.lead{font-size:21px;color:var(--muted);margin-top:28px;max-width:620px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:17px;border-radius:60px;padding:16px 30px;border:2px solid var(--ink);color:var(--ink)}
+.btn.fill{background:var(--accent);border-color:var(--accent);color:#fff}
+.note-s{font-size:14px;color:var(--muted);margin-top:18px}
+section{padding:56px 0;border-bottom:1.5px solid var(--rule)}
+h2{font-family:'Playfair Display',serif;font-weight:600;font-size:34px;line-height:1.15;margin-bottom:22px}
+p+p{margin-top:14px}
+ul.src{list-style:none;margin-top:18px}
+ul.src li{padding:14px 0;border-bottom:1.5px solid var(--rule)}
+ul.src li:last-child{border-bottom:none}
+.k{color:var(--accent);font-weight:700}
+ol.need{list-style:none;counter-reset:n}
+ol.need li{counter-increment:n;padding:12px 0 12px 56px;position:relative}
+ol.need li::before{content:counter(n,decimal-leading-zero);position:absolute;left:0;top:4px;font-family:'Playfair Display',serif;font-size:32px;color:var(--accent)}
+.step{display:grid;grid-template-columns:64px 1fr;gap:8px;padding:20px 0;border-bottom:1.5px solid var(--rule)}
+.step:last-of-type{border-bottom:none}
+.step .n{font-family:'Playfair Display',serif;font-size:44px;line-height:1;color:var(--accent)}
+.step b{display:block;font-size:19px;margin-bottom:4px}
+.say{background:var(--card);border-radius:14px;padding:14px 20px;margin-top:10px;font-weight:600;box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.box{background:var(--card);border-radius:18px;padding:28px;box-shadow:0 2px 6px rgba(0,0,0,.05)}
+footer{padding:48px 0 64px;font-size:15px;color:var(--muted)}
+.sig{font-family:'Playfair Display',serif;font-weight:600;font-size:24px;color:var(--ink);margin-bottom:10px}
+[data-l="en"]{display:none}
+body.en [data-l="uk"]{display:none}
+body.en [data-l="en"]{display:revert}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <div class="top">
+   <div class="eb">CLAUDE.md · <span data-l="uk">безкоштовний скіл</span><span data-l="en">free skill</span></div>
+   <div class="lang"><button id="b-uk" class="on" onclick="setLang('uk')">UA</button><button id="b-en" onclick="setLang('en')">EN</button></div>
+  </div>
+  <div class="rule-a"></div>
+
+  <div data-l="uk">
+   <h1>Claude знову<br><em>забув</em> мої правила</h1>
+   <p class="lead">Безкоштовний скіл від Іри Анк. Він допоможе зробити один файл правил, який Claude читає на початку кожної сесії. Більше не доведеться повторювати йому одне й те саме.</p>
+   <div class="btns">
+    <a class="btn fill" href="operatsiina-instruktsiia.skill" download>Завантажити скіл</a>
+    <a class="btn" href="https://github.com/iraank/claude-md">⭐ Поставити зірочку на GitHub</a>
+   </div>
+   <p class="note-s">Незалежний навчальний матеріал. Не є продуктом Anthropic.</p>
+  </div>
+
+  <div data-l="en">
+   <h1>Claude <em>forgot</em><br>my rules again</h1>
+   <p class="lead">A free skill by Ira Ank. It helps you make a single rules file that Claude reads at the start of every session, so you no longer have to repeat the same things to it.</p>
+   <div class="btns">
+    <a class="btn fill" href="operating-instructions.skill" download>Download the skill</a>
+    <a class="btn" href="https://github.com/iraank/claude-md">⭐ Star on GitHub</a>
+   </div>
+   <p class="note-s">Independent learning material. Not an Anthropic product.</p>
+  </div>
+ </div>
+</header>
+
+<main class="wrap">
+
+ <section>
+  <div data-l="uk">
+   <h2>Для кого це</h2>
+   <p>Для рекрутерів, коучів, власниць малого й мікробізнесу. Для всіх, хто працює з Claude без технічного досвіду і помічає, що Claude «забуває» їхні правила.</p>
+  </div>
+  <div data-l="en">
+   <h2>Who it's for</h2>
+   <p>Recruiters, coaches, small and micro business owners. Anyone who works with Claude without a technical background and notices that Claude "forgets" their rules.</p>
+  </div>
+ </section>
+
+ <section>
+  <div data-l="uk">
+   <h2>Звідки цей скіл</h2>
+   <p>Я оптимізую свою роботу з AI. Скіли я вже вміла створювати, але системи не було: правила були розкидані, і мені доводилось повторювати Claude одне й те саме. Тож я подивилась, як працюють ті, хто створює великі мовні моделі, і зібрала для себе один файл правил. Цей скіл допоможе зробити такий самий і вам.</p>
+   <ul class="src">
+    <li><span class="k">Андрій Карпаті</span>, автор ідей. Gist <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">«LLM Wiki»</a> і виступ <a href="https://www.youtube.com/watch?v=96jN2OCOfLs">«From Vibe Coding to Agentic Engineering»</a> (Sequoia AI Ascent 2026).</li>
+    <li><span class="k">Austin Marchese</span> розібрав ці ідеї у відео <a href="https://www.youtube.com/watch?v=7zZy1QTvokM">«Stop Prompting Claude. Use Karpathy's Method Instead.»</a></li>
+    <li><span class="k">Іра Анк</span>: адаптація для людей без технічного досвіду.</li>
+   </ul>
+  </div>
+  <div data-l="en">
+   <h2>Where this skill comes from</h2>
+   <p>I optimise my work with AI. I already knew how to build skills, but I had no system: my rules were scattered and I kept repeating the same things to Claude. So I looked at how the people who build large language models work, and put together one rules file for myself. This skill will help you make one too.</p>
+   <ul class="src">
+    <li><span class="k">Andrej Karpathy</span>, author of the ideas. Gist <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">"LLM Wiki"</a> and the talk <a href="https://www.youtube.com/watch?v=96jN2OCOfLs">"From Vibe Coding to Agentic Engineering"</a> (Sequoia AI Ascent 2026).</li>
+    <li><span class="k">Austin Marchese</span> broke these ideas down in the video <a href="https://www.youtube.com/watch?v=7zZy1QTvokM">"Stop Prompting Claude. Use Karpathy's Method Instead."</a></li>
+    <li><span class="k">Ira Ank</span>: adaptation for people without a technical background.</li>
+   </ul>
+  </div>
+ </section>
+
+ <section>
+  <div data-l="uk">
+   <h2>Що потрібно</h2>
+   <ol class="need">
+    <li><b>Платна підписка Claude</b> (Pro або вище). На безкоштовному плані потрібної вкладки Code немає.</li>
+    <li><b>Застосунок Claude для комп'ютера:</b> <a href="https://claude.ai/download">claude.ai/download</a>.</li>
+    <li><b>Одна робоча папка</b> на комп'ютері, де лежатимуть ваші файли. Якщо такої немає, створіть порожню папку, наприклад «Моя робота».</li>
+   </ol>
+  </div>
+  <div data-l="en">
+   <h2>What you need</h2>
+   <ol class="need">
+    <li><b>A paid Claude subscription</b> (Pro or higher). The Code tab you need is not available on the free plan.</li>
+    <li><b>The Claude desktop app:</b> <a href="https://claude.ai/download">claude.ai/download</a>.</li>
+    <li><b>One working folder</b> on your computer for your files. If you don't have one, create an empty folder, for example "My work".</li>
+   </ol>
+  </div>
+ </section>
+
+ <section>
+  <div data-l="uk">
+   <h2>6 кроків</h2>
+   <div class="step"><div class="n">1</div><div><b>Завантажте скіл</b>кнопкою вгорі сторінки. Це файл <code>operatsiina-instruktsiia.skill</code>.</div></div>
+   <div class="step"><div class="n">2</div><div><b>Відкрийте застосунок Claude</b>→ вкладка <b style="display:inline">Code</b> → виберіть свою робочу папку.</div></div>
+   <div class="step"><div class="n">3</div><div><b>Перетягніть файл скіла в чат</b>і напишіть:<div class="say">Встанови цей скіл</div>Якщо Claude просить дозволу щось запускати чи записувати, дозвольте.</div></div>
+   <div class="step"><div class="n">4</div><div><b>Відкрийте нову сесію</b>(нова розмова в тій самій папці) і напишіть:<div class="say">Зроби мені CLAUDE.md</div></div></div>
+   <div class="step"><div class="n">5</div><div><b>Відповідайте на питання.</b>Claude питатиме по одному: чим ви займаєтесь, які у вас напрями роботи, що йому можна робити самому, що тільки з вашого дозволу, а що ніколи. Наприкінці він покаже чернетку. Скажіть «затверджую» або внесіть правки.</div></div>
+   <div class="step"><div class="n">6</div><div><b>Перевірте.</b>Відкрийте ще одну нову сесію і спитайте:<div class="say">Які в мене правила роботи?</div>Якщо Claude переказує ваші правила, все працює.</div></div>
+   <p style="margin-top:24px"><b>Що ви отримаєте:</b> <code>CLAUDE.md</code> (ваші правила), <code>AGENTS.md</code> (копія для інших AI-агентів) і пам'ятку «Як доглядати за CLAUDE.md».</p>
+  </div>
+  <div data-l="en">
+   <h2>6 steps</h2>
+   <div class="step"><div class="n">1</div><div><b>Download the skill</b>with the button at the top. It's the file <code>operating-instructions.skill</code>.</div></div>
+   <div class="step"><div class="n">2</div><div><b>Open the Claude app</b>→ <b style="display:inline">Code</b> tab → choose your working folder.</div></div>
+   <div class="step"><div class="n">3</div><div><b>Drag the skill file into the chat</b>and type:<div class="say">Install this skill</div>If Claude asks permission to run or write something, allow it.</div></div>
+   <div class="step"><div class="n">4</div><div><b>Open a new session</b>(a new conversation in the same folder) and type:<div class="say">Make me a CLAUDE.md</div></div></div>
+   <div class="step"><div class="n">5</div><div><b>Answer the questions.</b>Claude will ask them one at a time: what you do, your areas of work, what it may do on its own, what only with your permission, and what never. At the end it will show you a draft. Say "I approve" or make changes.</div></div>
+   <div class="step"><div class="n">6</div><div><b>Check.</b>Open one more new session and ask:<div class="say">What are my working rules?</div>If Claude retells your rules, everything works.</div></div>
+   <p style="margin-top:24px"><b>What you get:</b> <code>CLAUDE.md</code> (your rules), <code>AGENTS.md</code> (a copy for other AI agents) and the memo "Caring for your CLAUDE.md".</p>
+  </div>
+ </section>
+
+ <section>
+  <div data-l="uk">
+   <h2>Якщо працюєте у звичайному чаті claude.ai</h2>
+   <p>Там скіл теж можна завантажити: <b>Customize → Skills → «+» → Upload a skill</b>. Але звичайний чат не бачить папок на вашому комп'ютері. Готові файли він дасть завантажити, а покласти їх у робочу папку доведеться самостійно.</p>
+  </div>
+  <div data-l="en">
+   <h2>If you work in the regular claude.ai chat</h2>
+   <p>You can upload the skill there too: <b>Customize → Skills → "+" → Upload a skill</b>. But the regular chat cannot see the folders on your computer. It will let you download the finished files, and you will need to put them in your working folder yourself.</p>
+  </div>
+ </section>
+
+ <section style="border-bottom:none">
+  <div class="box">
+   <div data-l="uk">
+    <h2>Хочете більше?</h2>
+    <p>Якщо скіл допоміг або щось не вийшло, напишіть мені. Я допомагаю коучам, рекрутерам і власникам бізнесу вибудувати роботу з AI так, щоб вона справді економила час. Давайте знайомитись.</p>
+    <div class="btns"><a class="btn fill" href="https://iraank.github.io/links">Усі посилання</a><a class="btn" href="https://instagram.com/iraank_coach">Instagram</a></div>
+   </div>
+   <div data-l="en">
+    <h2>Want more?</h2>
+    <p>If the skill helped, or something didn't work, message me. I help coaches, recruiters and business owners set up their work with AI so that it actually saves time. Let's get acquainted.</p>
+    <div class="btns"><a class="btn fill" href="https://iraank.github.io/links">All links</a><a class="btn" href="https://instagram.com/iraank_coach">Instagram</a></div>
+   </div>
+  </div>
+ </section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="sig">Coach Ira Ank.</div>
+  <p data-l="uk">Незалежний навчальний матеріал. Не є продуктом Anthropic. Claude є торговою маркою Anthropic.</p>
+  <p data-l="en">Independent learning material. Not an Anthropic product. Claude is a trademark of Anthropic.</p>
+ </div>
+</footer>
+
+<script>
+function setLang(l){
+ document.body.classList.toggle('en', l==='en');
+ document.documentElement.lang = l==='en' ? 'en' : 'uk';
+ document.getElementById('b-uk').classList.toggle('on', l!=='en');
+ document.getElementById('b-en').classList.toggle('on', l==='en');
+ history.replaceState(null,'', l==='en' ? '#en' : location.pathname);
+}
+if (location.hash==='#en' || (!location.hash && /^en\b/i.test(navigator.language||'') && false)) setLang('en');
+</script>
+</body>
+</html>
