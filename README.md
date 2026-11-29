@@ -2,7 +2,7 @@
 
 **Безкоштовний скіл від Іри Анк.** Він допоможе зробити один файл правил, який Claude читає на початку кожної сесії. Більше не доведеться повторювати йому одне й те саме.
 
-👉 **Покрокова інструкція:** [Google Doc (UA)](https://docs.google.com/document/d/1RcgeSRvnQXqYm4NlaXq2spKQL6RvBjbhFQV7WjMBQUw/edit) · [сторінка](https://iraank.github.io/claude-md)
+👉 **Покрокова інструкція:** [Google Doc (UA)](https://docs.google.com/document/d/1b7I_2OlqFcJW4nvpkd1A9rnUjY3MSiitUGurAmvrW3w/edit) · [сторінка](https://iraank.github.io/claude-md)
 
 ## Як встановити (3 кроки)
 
@@ -27,7 +27,7 @@
 
 **A free skill by Ira Ank.** It helps you make a single rules file that Claude reads at the start of every session, so you no longer have to repeat the same things to it.
 
-👉 **Step-by-step guide:** [Google Doc (EN)](https://docs.google.com/document/d/1XNPBs99S78BEC9SQEUCMpQtBboRRW6E70Abm0fOzA34/edit) · [web page](https://iraank.github.io/claude-md/#en)
+👉 **Step-by-step guide:** [Google Doc (EN)](https://docs.google.com/document/d/1oNme7lVaGK9MKJl5sEzjZRvkjO06gBc1Xyz2C1BUEcI/edit) · [web page](https://iraank.github.io/claude-md/#en)
 
 **Install (3 steps):**
 1. Click the green **Code** button at the top of this page and copy the link.
