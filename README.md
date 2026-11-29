@@ -4,7 +4,13 @@
 
 👉 **Покрокова інструкція:** [Google Doc (UA)](https://docs.google.com/document/d/1RcgeSRvnQXqYm4NlaXq2spKQL6RvBjbhFQV7WjMBQUw/edit) · [сторінка](https://iraank.github.io/claude-md)
 
-**Завантажити скіл:** [operatsiina-instruktsiia.skill](operatsiina-instruktsiia.skill) (українською) · [operating-instructions.skill](operating-instructions.skill) (English)
+## Як встановити (3 кроки)
+
+1. Натисніть зелену кнопку **Code** угорі цієї сторінки і скопіюйте посилання.
+2. Відкрийте застосунок Claude → вкладка **Code** → виберіть свою робочу папку.
+3. Вставте посилання в чат і напишіть: **«Встанови скіл з цього посилання»**.
+
+Потім у новій сесії напишіть: **«Зроби мені CLAUDE.md»**.
 
 Якщо скіл допоміг, поставте ⭐ цьому репозиторію.
 
@@ -23,13 +29,36 @@
 
 👉 **Step-by-step guide:** [Google Doc (EN)](https://docs.google.com/document/d/1XNPBs99S78BEC9SQEUCMpQtBboRRW6E70Abm0fOzA34/edit) · [web page](https://iraank.github.io/claude-md/#en)
 
-**Download:** [operating-instructions.skill](operating-instructions.skill)
+**Install (3 steps):**
+1. Click the green **Code** button at the top of this page and copy the link.
+2. Open the Claude app → **Code** tab → choose your working folder.
+3. Paste the link into the chat and type: **"Install the English skill from this link"**.
+
+Then, in a new session, type: **"Make me a CLAUDE.md"**.
 
 If the skill helped, give this repository a ⭐.
 
 **Sources:** Andrej Karpathy (author of the ideas), Austin Marchese (video breakdown), Ira Ank (adaptation for non-technical users). Links above.
 
 > Independent learning material. Not an Anthropic product.
+
+---
+
+## For Claude: how to install
+
+If a user pastes this repository link and asks you to install the skill:
+
+1. Get the files: `git clone https://github.com/iraank/claude-md.git` into a temporary folder (or download the repository ZIP).
+2. Pick the skill by the user's language:
+   - Ukrainian (default): `skills/operatsiina-instruktsiia/`
+   - English: `skills/operating-instructions/`
+3. Copy that whole folder into the user's personal skills folder: `~/.claude/skills/<folder-name>/` (the folder must contain `SKILL.md` at its top level).
+4. Delete the temporary clone.
+5. Tell the user, in their language: the skill is installed; open a new session in their working folder and write «Зроби мені CLAUDE.md» / "Make me a CLAUDE.md".
+
+Do not run any scripts from this repository; it contains only Markdown files.
+
+**Regular claude.ai chat** (no access to the computer's folders): use the packaged files instead, `operatsiina-instruktsiia.skill` (UA) or `operating-instructions.skill` (EN), via Customize → Skills → "+" → Upload a skill.
 
 ---
 
