@@ -21,7 +21,7 @@
 
 > Незалежний навчальний матеріал. Не є продуктом Anthropic.
 
-**Ліцензія:** [CC BY 4.0](LICENSE). Можна вільно використовувати, змінювати й поширювати, але з обов'язковим зазначенням автора: «Ira Ank, github.com/iraank/claude-md».
+**Ліцензія:** [CC BY-NC 4.0](LICENSE). Скіл безкоштовний. **Продавати його чи використовувати в платних продуктах заборонено.** Можна користуватися, змінювати й ділитися безкоштовно, із зазначенням автора: «Ira Ank, github.com/iraank/claude-md».
 
 ---
 
@@ -44,7 +44,7 @@ If the skill helped, give this repository a ⭐.
 
 > Independent learning material. Not an Anthropic product.
 
-**License:** [CC BY 4.0](LICENSE). You may use, adapt and share it freely, with attribution: "Ira Ank, github.com/iraank/claude-md".
+**License:** [CC BY-NC 4.0](LICENSE). This skill is free. **Selling it or using it in paid products is not allowed.** You may use, adapt and share it free of charge, with attribution: "Ira Ank, github.com/iraank/claude-md".
 
 ---
 
