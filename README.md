@@ -21,6 +21,8 @@
 
 > Незалежний навчальний матеріал. Не є продуктом Anthropic.
 
+**Ліцензія:** [CC BY 4.0](LICENSE). Можна вільно використовувати, змінювати й поширювати, але з обов'язковим зазначенням автора: «Ira Ank, github.com/iraank/claude-md».
+
 ---
 
 ## English
@@ -41,6 +43,8 @@ If the skill helped, give this repository a ⭐.
 **Sources:** Andrej Karpathy (author of the ideas), Austin Marchese (video breakdown), Ira Ank (adaptation for non-technical users). Links above.
 
 > Independent learning material. Not an Anthropic product.
+
+**License:** [CC BY 4.0](LICENSE). You may use, adapt and share it freely, with attribution: "Ira Ank, github.com/iraank/claude-md".
 
 ---
 
