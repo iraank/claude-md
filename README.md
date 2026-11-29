@@ -2,7 +2,7 @@
 
 **Безкоштовний скіл від Іри Анк.** Він допоможе зробити один файл правил, який Claude читає на початку кожної сесії. Більше не доведеться повторювати йому одне й те саме.
 
-👉 **Покрокова інструкція:** [Google Doc (UA)](https://docs.google.com/document/d/1NSdDulDrkFEImM__E_ghgMz2hxRLzbCMrYxDy6cd9kk/edit) · [сторінка](https://iraank.github.io/claude-md)
+👉 **Покрокова інструкція:** [Google Doc (UA)](https://docs.google.com/document/d/1RcgeSRvnQXqYm4NlaXq2spKQL6RvBjbhFQV7WjMBQUw/edit) · [сторінка](https://iraank.github.io/claude-md)
 
 **Завантажити скіл:** [operatsiina-instruktsiia.skill](operatsiina-instruktsiia.skill) (українською) · [operating-instructions.skill](operating-instructions.skill) (English)
 
@@ -21,7 +21,7 @@
 
 **A free skill by Ira Ank.** It helps you make a single rules file that Claude reads at the start of every session, so you no longer have to repeat the same things to it.
 
-👉 **Step-by-step guide:** [Google Doc (EN)](https://docs.google.com/document/d/1TY17VOLUI5zG0yEI2eGgs2LZqmiGoonWp5Z68Us10u4/edit) · [web page](https://iraank.github.io/claude-md/#en)
+👉 **Step-by-step guide:** [Google Doc (EN)](https://docs.google.com/document/d/1XNPBs99S78BEC9SQEUCMpQtBboRRW6E70Abm0fOzA34/edit) · [web page](https://iraank.github.io/claude-md/#en)
 
 **Download:** [operating-instructions.skill](operating-instructions.skill)
 
